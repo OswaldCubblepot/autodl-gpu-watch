@@ -1,0 +1,38 @@
+{
+  "mode": "stock",
+
+  "instanceName": "我的 AutoDL 实例",
+
+  "stock": {
+    "token": "把浏览器 localStorage 里的 token 贴这里（以 eyJ 开头的一长串）",
+    "appVersion": "v6.61.1",
+    "instanceUuid": "在 AutoDL 控制台实例列表里看你自己的 uuid",
+    "autoPowerOn": true,
+    "intervalSeconds": 15,
+    "scanOtherMachines": true,
+    "gpuNameKeyword": ""
+  },
+
+  "ssh": {
+    "host": "connect.xxxxx.seetacloud.com",
+    "port": 30555,
+    "user": "root",
+    "password": "实例的 root 密码（只有 SSH 版 watch.ps1 用到）",
+    "keyFile": ""
+  },
+
+  "probe": {
+    "intervalSeconds": 60,
+    "timeoutSeconds": 15,
+    "freeIfMemoryUsedBelowMb": 1000,
+    "freeIfUtilBelowPercent": 20,
+    "maxConsecutiveFailures": 3
+  },
+
+  "alert": {
+    "repeatMinutes": 5,
+    "popupAutoCloseSeconds": 120,
+    "soundEnabled": true,
+    "muteMinutes": 120
+  }
+}
